@@ -38,6 +38,3 @@
 [submodule "urltools"]
 	path = urltools
 	url = https://github.com/ironholds/urltools
-[submodule "webreadr"]
-	path = webreadr
-	url = https://github.com/ironholds/webreadr
